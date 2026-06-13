@@ -1,2 +1,2 @@
 # read
-Hi I am Rayyan, I'm 16 who's passionate about Game development and currently working on a game. I know python,Godot &amp; unity, learning blender.
+Hai, I'm Rayyan 16 years old who's a aspiring game developer learning Lua, GDScript, and Blender alongside Python. Experienced with Godot and Unity engines. interested to work on Game project or any other.
